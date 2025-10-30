@@ -1,0 +1,6 @@
+/vida-ativa
+│
+├── index.html          → página principal
+├── planos.html         → página secundária com lista de planos
+├── cadastro.html       → página secundária com formulário
+└── style.css           → folha de estilo
